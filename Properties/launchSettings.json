@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SolarConsumer": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

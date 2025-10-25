@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SolarConsumer", "SolarConsumer.csproj", "{3EAAB794-601A-4272-A2FA-6B9F04AF2F52}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestSolarConsumer", "..\TestSolarConsumer\TestSolarConsumer.csproj", "{D77DE24C-3C15-4040-8BBB-9AE68E0BA462}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3EAAB794-601A-4272-A2FA-6B9F04AF2F52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EAAB794-601A-4272-A2FA-6B9F04AF2F52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EAAB794-601A-4272-A2FA-6B9F04AF2F52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EAAB794-601A-4272-A2FA-6B9F04AF2F52}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D77DE24C-3C15-4040-8BBB-9AE68E0BA462}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D77DE24C-3C15-4040-8BBB-9AE68E0BA462}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D77DE24C-3C15-4040-8BBB-9AE68E0BA462}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D77DE24C-3C15-4040-8BBB-9AE68E0BA462}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0DE6C43-9FA8-4761-A0F9-5E460665EBE5}
+	EndGlobalSection
+EndGlobal
